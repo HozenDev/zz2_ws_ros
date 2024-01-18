@@ -11,23 +11,25 @@
 #include <nav_msgs/Path.h>
 
 std::ofstream results;
+int counter;
 
-void odometry_callback(const geometry_msgs::PoseStamped::ConstPtr & msg)
+void odometry_callback(const nav_msgs::Path::ConstPtr & msg)
 {
     std::cout << "Odometry callback\n";
-    results << msg->pose.position.x << "," << msg->pose.position.y << ",";
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
 }
 
-void gps_rtk_callback(const geometry_msgs::PoseStamped::ConstPtr& msg)
+void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
 {
     std::cout << "Rtk callback\n";
-    results << msg->pose.position.x << "," << msg->pose.position.y << "\n";
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
+    counter++;
 }
 
-void gps_natural_callback(const geometry_msgs::PoseStamped::ConstPtr& msg)
+void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
 {
     std::cout << "Natural callback\n";
-    results << msg->pose.position.x << "," << msg->pose.position.y << ",";
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
 }
 
 int main(int argc, char ** argv)
@@ -36,7 +38,8 @@ int main(int argc, char ** argv)
 
     ros::NodeHandle n;
 
-    results.open("results.csv");
+    results.open("../results.csv");
+    counter = 0;
 
     ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 1000, odometry_callback);
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 1000, gps_rtk_callback);
