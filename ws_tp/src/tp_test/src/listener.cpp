@@ -2,8 +2,6 @@
 #include <nav_msgs/Odometry.h>
 #include <nav_msgs/Path.h>
 
-#include "tp_msgs/Sinus.h"
-
 #include <cmath>
 
 ofstream results("results.csv");
