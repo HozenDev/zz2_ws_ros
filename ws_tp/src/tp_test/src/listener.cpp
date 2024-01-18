@@ -75,16 +75,18 @@ int main(int argc, char ** argv)
 
     while(ros::ok())
     {
-	ros::spin();
-	
 	while (!(odom_done && rtk_done && nat_done))
 	{
+	    ros::spinOnce();
 	    loop_rate.sleep();
 	}
-	
-	odom_done = false;
-	rtk_done = false;
-	nat_done = false;
+
+	while (odom_done || rtk_done || nat_done)
+	{
+	    odom_done = false;
+	    rtk_done = false;
+	    nat_done = false;
+	}
     }
 
     return 0;
