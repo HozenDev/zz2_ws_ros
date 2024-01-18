@@ -101,5 +101,7 @@ int main(int argc, char ** argv)
 	loop_rate.sleep();
     }
 
+    results.close();
+
     return 0;
 }
