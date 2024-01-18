@@ -42,6 +42,5 @@
 <remap from="gps_nat_in" to="/natural/gps_planar" />
 
 <node pkg="tp_2" type="tp_2" name="tp_2" />
-<node pkg="tp_test" type="tp_test_listener" name="tp_test_listener" />
 
 </launch>
