@@ -9,7 +9,7 @@ std::ofstream results("results.csv");
 void odometry_callback(const geometry_msgs::PoseStamped::ConstPtr & msg)
 {
     std::cout << "Odometry callback\n";
-    results << msg->pose.pose.position.x << "," << msg->pose.pose.position.y << ",";
+    results << msg->pose.position.x << "," << msg->pose.position.y << ",";
 }
 
 void gps_rtk_callback(const geometry_msgs::PoseStamped::ConstPtr& msg)
