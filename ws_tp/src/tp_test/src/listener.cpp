@@ -8,19 +8,19 @@ ofstream results("results.csv");
 
 void odometry_callback(const geometry_msgs::PoseStamped::ConstPtr & msg)
 {
-    std::cout << "Odometry callback\n"
+    std::cout << "Odometry callback\n";
     results << msg->pose.pose.position.x << "," << msg->pose.pose.position.y << ",";
 }
 
 void gps_rtk_callback(const geometry_msgs::PoseStamped::ConstPtr& msg)
 {
-    std::cout << "Rtk callback\n"
+    std::cout << "Rtk callback\n";
     results << msg->pose.position.x << "," << msg->pose.position.y << "\n";
 }
 
 void gps_natural_callback(const geometry_msgs::PoseStamped::ConstPtr& msg)
 {
-    std::cout << "Natural callback\n"
+    std::cout << "Natural callback\n";
     results << msg->pose.position.x << "," << msg->pose.position.y << ",";
 }
 
