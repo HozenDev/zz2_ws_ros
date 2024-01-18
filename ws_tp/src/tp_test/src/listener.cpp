@@ -4,7 +4,7 @@
 
 #include <cmath>
 
-ofstream results("results.csv");
+std::ofstream results("results.csv");
 
 void odometry_callback(const geometry_msgs::PoseStamped::ConstPtr & msg)
 {
