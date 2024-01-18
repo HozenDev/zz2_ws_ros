@@ -12,7 +12,9 @@
 
 std::ofstream results;
 int counter;
+
 std::mutex results_mutex;
+std::mutex done_mutex;
 
 bool odom_done;
 bool rtk_done;
@@ -26,7 +28,10 @@ void odometry_callback(const nav_msgs::Path::ConstPtr & msg)
 	std::cout << "Odometry callback\n";
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
 	results_mutex.unlock();
+
+	done_mutex.lock();
 	odom_done = true;
+	done_mutex.unlock();
     }
 }
 
@@ -38,7 +43,10 @@ void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
 	std::cout << "Rtk callback\n";
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
 	results_mutex.unlock();
+
+	done_mutex.lock();
 	rtk_done = true;
+	done_mutex.unlock();
     }
 }
 
@@ -51,7 +59,10 @@ void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
 	counter++;
 	results_mutex.unlock();
+
+	done_mutex.lock();
 	nat_done = true;
+	done_mutex.unlock();
     }
 }
 
@@ -71,21 +82,24 @@ int main(int argc, char ** argv)
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 3, gps_rtk_callback);
     ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 3, gps_natural_callback);
 
-    ros::Rate loop_rate(0.1); // 300 Hz
+    ros::Rate loop_rate(30); // 300 Hz
 
     while(ros::ok())
     {
+	ros::spin();
+	
 	while (!(odom_done && rtk_done && nat_done))
 	{
-	    ros::spinOnce();
 	    loop_rate.sleep();
 	}
 
 	while (odom_done || rtk_done || nat_done)
 	{
+	    done_mutex.lock();
 	    odom_done = false;
 	    rtk_done = false;
 	    nat_done = false;
+	    done_mutex.unlock();
 	}
     }
 
