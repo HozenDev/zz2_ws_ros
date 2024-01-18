@@ -38,7 +38,7 @@ int main(int argc, char ** argv)
 
     ros::NodeHandle n;
 
-    results.open("../results.csv");
+    results.open("results.csv");
     counter = 0;
 
     ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 1000, odometry_callback);
