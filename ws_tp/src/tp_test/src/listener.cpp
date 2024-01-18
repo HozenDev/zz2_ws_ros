@@ -25,8 +25,12 @@ void odometry_callback(const nav_msgs::Path::ConstPtr & msg)
     if (!odom_done)
     {
 	results_mutex.lock();
+	results.open("results.csv");
+
 	std::cout << "Odometry callback\n";
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+
+	results.close();
 	results_mutex.unlock();
 
 	done_mutex.lock();
@@ -40,10 +44,14 @@ void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
     if (!rtk_done)
     {
 	results_mutex.lock();
+	results.open("results.csv");
+	
 	std::cout << "Rtk callback\n";
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
-	results_mutex.unlock();
 
+	results.close();
+	results_mutex.unlock();
+	
 	done_mutex.lock();
 	rtk_done = true;
 	done_mutex.unlock();
@@ -55,9 +63,12 @@ void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
     if (!nat_done)
     {
 	results_mutex.lock();
+	results.open("results.csv");
+	
 	std::cout << "Natural callback\n";
 	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
-	counter++;
+
+	results.close();
 	results_mutex.unlock();
 
 	done_mutex.lock();
@@ -72,7 +83,6 @@ int main(int argc, char ** argv)
 
     ros::NodeHandle n;
 
-    results.open("results.csv");
     counter = 0;
     odom_done = false;
     rtk_done = false;
@@ -96,6 +106,7 @@ int main(int argc, char ** argv)
 	odom_done = false;
 	rtk_done = false;
 	nat_done = false;
+	counter++;
 	done_mutex.unlock();
 
 	loop_rate.sleep();
