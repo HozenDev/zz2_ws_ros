@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/pavin_drawing"
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/pavin_drawing.pdb"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/pavin_drawing"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/pavin_drawing.pdb"
   "CMakeFiles/pavin_drawing.dir/src/draw_pavin.cpp.o"
   "CMakeFiles/pavin_drawing.dir/src/map_pavin.cpp.o"
 )

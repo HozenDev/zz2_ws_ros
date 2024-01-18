@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/libgps_nmea.pdb"
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/libgps_nmea.so"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/libgps_nmea.pdb"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/libgps_nmea.so"
   "CMakeFiles/gps_nmea.dir/src/projection/LambertCoord.cpp.o"
   "CMakeFiles/gps_nmea.dir/src/projection/LocalPlanarCoord.cpp.o"
   "CMakeFiles/gps_nmea.dir/src/projection/UTMCoord.cpp.o"

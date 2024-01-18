@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/draw_image.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/draw_image.cpp
 ros/ros.h
 -
 image_transport/image_transport.h

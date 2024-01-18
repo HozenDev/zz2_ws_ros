@@ -4,5 +4,5 @@ PROJECT_PKG_CONFIG_INCLUDE_DIRS = "${prefix}/include".split(';') if "${prefix}/i
 PROJECT_CATKIN_DEPENDS = "message_runtime;message_filters;nav_msgs;roscpp;sensor_msgs;std_msgs;tf;ip_drawing_tools".replace(';', ' ')
 PKG_CONFIG_LIBRARIES_WITH_PREFIX = "-lgps_nmea".split(';') if "-lgps_nmea" != "" else []
 PROJECT_NAME = "gps_nmea"
-PROJECT_SPACE_DIR = "/home/local.isima.fr/endurel/ws_tp/install"
+PROJECT_SPACE_DIR = "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install"
 PROJECT_VERSION = "0.0.0"

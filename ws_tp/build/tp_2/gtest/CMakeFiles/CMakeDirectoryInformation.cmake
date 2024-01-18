@@ -3,7 +3,7 @@
 
 # Relative path conversion top directories.
 set(CMAKE_RELATIVE_PATH_TOP_SOURCE "/usr/src/googletest")
-set(CMAKE_RELATIVE_PATH_TOP_BINARY "/home/local.isima.fr/endurel/ws_tp/build/tp_2")
+set(CMAKE_RELATIVE_PATH_TOP_BINARY "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_2")
 
 # Force unix paths in dependencies.
 set(CMAKE_FORCE_UNIX_PATHS 1)

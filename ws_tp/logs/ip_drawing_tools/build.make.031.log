@@ -1,0 +1,6 @@
+[35m[1mScanning dependencies of target ip_drawing_tools[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/ip_drawing_tools.dir/src/pathpublisher.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/ip_drawing_tools.dir/src/covpublisher.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/ip_drawing_tools.dir/src/trajpublisher.cpp.o[0m
+[100%] [32m[1mLinking CXX shared library /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/ip_drawing_tools/lib/libip_drawing_tools.so[0m
+[100%] Built target ip_drawing_tools

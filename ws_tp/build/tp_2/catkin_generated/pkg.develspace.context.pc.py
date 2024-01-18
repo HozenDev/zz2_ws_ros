@@ -4,5 +4,5 @@ PROJECT_PKG_CONFIG_INCLUDE_DIRS = "".split(';') if "" != "" else []
 PROJECT_CATKIN_DEPENDS = "".replace(';', ' ')
 PKG_CONFIG_LIBRARIES_WITH_PREFIX = "".split(';') if "" != "" else []
 PROJECT_NAME = "tp_2"
-PROJECT_SPACE_DIR = "/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_2"
+PROJECT_SPACE_DIR = "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_2"
 PROJECT_VERSION = "0.0.0"

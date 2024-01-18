@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_driver"
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_driver.pdb"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_driver"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_driver.pdb"
   "CMakeFiles/gps_nmea_driver.dir/src/gps/Gps.cpp.o"
   "CMakeFiles/gps_nmea_driver.dir/src/gps/GpsNode.cpp.o"
   "CMakeFiles/gps_nmea_driver.dir/src/gps/SerialGps.cpp.o"

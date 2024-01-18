@@ -6,5 +6,5 @@ CXX_FLAGS = -std=c++14  -Wall -fPIC   -std=c++11
 
 CXX_DEFINES = -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"ip_drawing_tools\" -Dip_drawing_tools_EXPORTS
 
-CXX_INCLUDES = -I/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp 
+CXX_INCLUDES = -I/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp 
 

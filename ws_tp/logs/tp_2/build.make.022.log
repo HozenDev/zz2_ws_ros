@@ -1,0 +1,5 @@
+[35m[1mScanning dependencies of target tp_2[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/tp_2.dir/src/tp2.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/tp_2.dir/src/node_tp2.cpp.o[0m
+[100%] [32m[1mLinking CXX executable /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_2/lib/tp_2/tp_2[0m
+[100%] Built target tp_2

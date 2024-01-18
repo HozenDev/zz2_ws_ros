@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/Date_gps.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/Date_gps.h
 string
 -
 vector
@@ -24,7 +24,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsCRT.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsCRT.h
 string
 -
 vector
@@ -42,7 +42,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
 string
 -
 vector
@@ -62,7 +62,7 @@ std_msgs/Header.h
 gps_nmea/WGS84.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGST.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGST.h
 string
 -
 vector
@@ -80,7 +80,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGSV.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGSV.h
 string
 -
 vector
@@ -98,7 +98,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsLTN.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsLTN.h
 string
 -
 vector
@@ -116,7 +116,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsRMC.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsRMC.h
 string
 -
 vector
@@ -138,7 +138,7 @@ gps_nmea/WGS84.h
 gps_nmea/Date_gps.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsStringFix.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsStringFix.h
 string
 -
 vector
@@ -156,7 +156,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsVTG.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsVTG.h
 string
 -
 vector
@@ -174,7 +174,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
 string
 -
 vector
@@ -190,7 +190,7 @@ ros/builtin_message_traits.h
 ros/message_operations.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/parser/GpsFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/parser/GpsFrame.hpp
 chrono
 -
 gps_nmea/GpsGGA.h
@@ -208,9 +208,9 @@ gps_nmea/GpsCRT.h
 gps_nmea/GpsGSV.h
 -
 tools/NmeaFrame.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/parser/tools/NmeaFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/parser/tools/NmeaFrame.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/tools/NmeaFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/tools/NmeaFrame.hpp
 cinttypes
 -
 string
@@ -220,7 +220,7 @@ vector
 ostream
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/parser/GpsFrame.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/parser/GpsFrame.cpp
 stdexcept
 -
 functional
@@ -242,21 +242,21 @@ chrono
 ros/ros.h
 -
 parser/GpsFrame.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/parser/parser/GpsFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/parser/parser/GpsFrame.hpp
 gps_nmea/Date_gps.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/parser/GpsParser.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/parser/GpsParser.cpp
 ros/ros.h
 -
 string
 -
 parser/GpsFrame.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/parser/parser/GpsFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/parser/parser/GpsFrame.hpp
 gps_nmea/GpsStringFix.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/tools/NmeaFrame.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/tools/NmeaFrame.cpp
 cstring
 -
 stdexcept
@@ -264,7 +264,7 @@ stdexcept
 iostream
 -
 tools/NmeaFrame.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/tools/tools/NmeaFrame.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/tools/tools/NmeaFrame.hpp
 
 /opt/ros/noetic/include/ros/advertise_options.h
 ros/forwards.h

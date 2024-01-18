@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/draw_position"
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/draw_position.pdb"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/draw_position"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/pavin_drawing/lib/pavin_drawing/draw_position.pdb"
   "CMakeFiles/draw_position.dir/src/draw_position.cpp.o"
 )
 

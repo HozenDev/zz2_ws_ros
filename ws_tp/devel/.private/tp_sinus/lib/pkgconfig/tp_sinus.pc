@@ -1,4 +1,4 @@
-prefix=/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_sinus
+prefix=/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_sinus
 
 Name: tp_sinus
 Description: Description of tp_sinus

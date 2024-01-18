@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsStringFix.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsStringFix.h
 string
 -
 vector
@@ -24,7 +24,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/Gps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/Gps.hpp
 string
 -
 memory
@@ -34,55 +34,55 @@ thread
 ros/ros.h
 -
 vbus_sockets/SyncPair.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/vbus_sockets/SyncPair.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/vbus_sockets/SyncPair.hpp
 vbus_sockets/Descriptor.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/vbus_sockets/Descriptor.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/SerialGps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/SerialGps.hpp
 string
 -
 ros/ros.h
 -
 serial/SerialLink.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/serial/SerialLink.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/serial/SerialLink.hpp
 gps/Gps.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/gps/gps/Gps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/gps/gps/Gps.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/serial/SerialLink.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/serial/SerialLink.hpp
 string
 -
 vbus_sockets/Descriptor.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/serial/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/serial/vbus_sockets/Descriptor.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/Descriptor.hpp
 sys/ioctl.h
 -
 string
 -
 vbus_sockets/NonCopyable.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/NonCopyable.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/NonCopyable.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/Selector.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/Selector.hpp
 sys/select.h
 -
 chrono
 -
 vbus_sockets/NonCopyable.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/SocketPair.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/SocketPair.hpp
 vbus_sockets/NonCopyable.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/NonCopyable.hpp
 vbus_sockets/Descriptor.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/Descriptor.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/SyncPair.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/SyncPair.hpp
 vbus_sockets/Descriptor.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/vbus_sockets/vbus_sockets/Descriptor.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/Gps.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/Gps.cpp
 ros/ros.h
 -
 iostream
@@ -96,25 +96,25 @@ stdexcept
 sstream
 -
 vbus_sockets/Selector.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/vbus_sockets/Selector.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/vbus_sockets/Selector.hpp
 gps/Gps.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/gps/Gps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/gps/Gps.hpp
 gps_nmea/GpsStringFix.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/GpsNode.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/GpsNode.cpp
 ros/ros.h
 -
 memory
 -
 gps/SerialGps.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/gps/SerialGps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/gps/SerialGps.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/SerialGps.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/SerialGps.cpp
 gps/SerialGps.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/gps/gps/SerialGps.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/gps/gps/SerialGps.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/serial/SerialLink.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/serial/SerialLink.cpp
 linux/serial.h
 -
 sys/ioctl.h
@@ -132,9 +132,9 @@ cassert
 iostream
 -
 serial/SerialLink.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/serial/serial/SerialLink.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/serial/serial/SerialLink.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/vbus_sockets/Descriptor.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/vbus_sockets/Descriptor.cpp
 sys/select.h
 -
 stdexcept
@@ -150,9 +150,9 @@ sys/stat.h
 fcntl.h
 -
 vbus_sockets/Descriptor.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/vbus_sockets/vbus_sockets/Descriptor.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/vbus_sockets/vbus_sockets/Descriptor.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/vbus_sockets/Selector.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/vbus_sockets/Selector.cpp
 cassert
 -
 stdexcept
@@ -168,7 +168,7 @@ vbus_sockets/Descriptor.hpp
 vbus_sockets/Selector.hpp
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/vbus_sockets/SocketPair.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/vbus_sockets/SocketPair.cpp
 stdexcept
 -
 cinttypes
@@ -182,7 +182,7 @@ unistd.h
 vbus_sockets/SocketPair.hpp
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/vbus_sockets/SyncPair.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/vbus_sockets/SyncPair.cpp
 stdexcept
 -
 cinttypes

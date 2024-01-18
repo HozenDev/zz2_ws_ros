@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
 string
 -
 vector
@@ -26,7 +26,7 @@ std_msgs/Header.h
 gps_nmea/WGS84.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
 string
 -
 vector
@@ -42,7 +42,7 @@ ros/builtin_message_traits.h
 ros/message_operations.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/academic/GpsAntiAcademic.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/academic/GpsAntiAcademic.cpp
 ros/ros.h
 -
 gps_nmea/GpsGGA.h

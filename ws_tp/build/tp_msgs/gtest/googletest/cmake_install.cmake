@@ -2,7 +2,7 @@
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "/home/local.isima.fr/endurel/ws_tp/install")
+  set(CMAKE_INSTALL_PREFIX "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 

@@ -158,7 +158,7 @@ cstdlib
 string
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/include/pavin_drawing/map_pavin.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/include/pavin_drawing/map_pavin.hpp
 ros/ros.h
 -
 visualization_msgs/Marker.h
@@ -172,13 +172,13 @@ math.h
 memory
 -
 projection/LocalPlanarCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/include/pavin_drawing/projection/LocalPlanarCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/include/pavin_drawing/projection/LocalPlanarCoord.hpp
 projection/UTMCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/include/pavin_drawing/projection/UTMCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/include/pavin_drawing/projection/UTMCoord.hpp
 gps_nmea/GpsPlanar.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/draw_pavin.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/draw_pavin.cpp
 ros/ros.h
 -
 memory
@@ -190,11 +190,11 @@ cmath
 stdlib.h
 -
 pavin_drawing/map_pavin.hpp
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/pavin_drawing/map_pavin.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/pavin_drawing/map_pavin.hpp
 gps_nmea/GpsGGA.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/map_pavin.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/map_pavin.cpp
 iostream
 -
 fstream
@@ -208,7 +208,7 @@ cmath
 algorithm
 -
 pavin_drawing/map_pavin.hpp
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/pavin_drawing/map_pavin.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/pavin_drawing/map_pavin.hpp
 
 /opt/ros/noetic/include/geometry_msgs/Point.h
 string

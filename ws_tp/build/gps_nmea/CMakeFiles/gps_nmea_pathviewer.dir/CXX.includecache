@@ -6,7 +6,21 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsPlanar.h
+/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/pathpublisher.h
+string
+-
+ros/ros.h
+-
+nav_msgs/Path.h
+-
+tf/transform_broadcaster.h
+-
+eigen3/Eigen/Dense
+-
+visualization_msgs/Marker.h
+-
+
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsPlanar.h
 string
 -
 vector
@@ -24,7 +38,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/viewer/GpsToPathViewer.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/viewer/GpsToPathViewer.cpp
 ros/ros.h
 -
 gps_nmea/GpsPlanar.h
@@ -32,20 +46,6 @@ gps_nmea/GpsPlanar.h
 geometry_msgs/Point.h
 -
 ip_drawing_tools/pathpublisher.h
--
-
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/pathpublisher.h
-string
--
-ros/ros.h
--
-nav_msgs/Path.h
--
-tf/transform_broadcaster.h
--
-eigen3/Eigen/Dense
--
-visualization_msgs/Marker.h
 -
 
 /opt/ros/noetic/include/geometry_msgs/Point.h

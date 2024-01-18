@@ -42,7 +42,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/src/draw_position.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing/src/draw_position.cpp
 ros/ros.h
 -
 message_filters/subscriber.h

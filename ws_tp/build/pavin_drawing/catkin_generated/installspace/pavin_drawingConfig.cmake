@@ -67,14 +67,14 @@ set(pavin_drawing_CONFIG_INCLUDED TRUE)
 
 # set variables for source/devel/install prefixes
 if("FALSE" STREQUAL "TRUE")
-  set(pavin_drawing_SOURCE_PREFIX /home/local.isima.fr/endurel/ws_tp/src/pavin_drawing)
-  set(pavin_drawing_DEVEL_PREFIX /home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing)
+  set(pavin_drawing_SOURCE_PREFIX /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/pavin_drawing)
+  set(pavin_drawing_DEVEL_PREFIX /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/pavin_drawing)
   set(pavin_drawing_INSTALL_PREFIX "")
   set(pavin_drawing_PREFIX ${pavin_drawing_DEVEL_PREFIX})
 else()
   set(pavin_drawing_SOURCE_PREFIX "")
   set(pavin_drawing_DEVEL_PREFIX "")
-  set(pavin_drawing_INSTALL_PREFIX /home/local.isima.fr/endurel/ws_tp/install)
+  set(pavin_drawing_INSTALL_PREFIX /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install)
   set(pavin_drawing_PREFIX ${pavin_drawing_INSTALL_PREFIX})
 endif()
 
@@ -154,7 +154,7 @@ foreach(library ${libraries})
     set(lib_path "")
     set(lib "${library}-NOTFOUND")
     # since the path where the library is found is returned we have to iterate over the paths manually
-    foreach(path /home/local.isima.fr/endurel/ws_tp/install/lib;/home/local.isima.fr/endurel/ws_tp/devel/lib;/opt/ros/noetic/lib)
+    foreach(path /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install/lib;/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/lib;/opt/ros/noetic/lib)
       find_library(lib ${library}
         PATHS ${path}
         NO_DEFAULT_PATH NO_CMAKE_FIND_ROOT_PATH)

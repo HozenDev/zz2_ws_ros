@@ -1,1 +1,1 @@
-/usr/bin/c++ -fPIC -std=c++14  -Wall  -shared -Wl,-soname,libgmock.so -o ../lib/libgmock.so CMakeFiles/gmock.dir/src/gmock-all.cc.o  -Wl,-rpath,/home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools/gtest/lib ../lib/libgtest.so -lpthread 
+/usr/bin/c++ -fPIC -std=c++14  -Wall  -shared -Wl,-soname,libgmock.so -o ../lib/libgmock.so CMakeFiles/gmock.dir/src/gmock-all.cc.o  -Wl,-rpath,/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools/gtest/lib ../lib/libgtest.so -lpthread 

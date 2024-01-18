@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_msgs/share/common-lisp/ros/tp_msgs/msg/Sinus.lisp"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_msgs/share/common-lisp/ros/tp_msgs/msg/Sinus.lisp"
   "CMakeFiles/tp_msgs_generate_messages_lisp"
 )
 

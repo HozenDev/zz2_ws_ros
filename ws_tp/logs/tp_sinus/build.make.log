@@ -1,8 +1,2 @@
-[35m[1mScanning dependencies of target tp_sinus_node[0m
-[35m[1mScanning dependencies of target tp_sinus_node_converter[0m
-[ 25%] [32mBuilding CXX object CMakeFiles/tp_sinus_node_converter.dir/src/tp_sinus_node_converter.cpp.o[0m
-[ 50%] [32mBuilding CXX object CMakeFiles/tp_sinus_node.dir/src/tp_sinus_node.cpp.o[0m
-[ 75%] [32m[1mLinking CXX executable /home/local.isima.fr/endurel/ws_tp/devel/.private/tp_sinus/lib/tp_sinus/tp_sinus_node[0m
-[ 75%] Built target tp_sinus_node
-[100%] [32m[1mLinking CXX executable /home/local.isima.fr/endurel/ws_tp/devel/.private/tp_sinus/lib/tp_sinus/tp_sinus_node_converter[0m
+[ 50%] Built target tp_sinus_node
 [100%] Built target tp_sinus_node_converter

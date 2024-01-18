@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/Date_gps.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/Date_gps.h
 string
 -
 vector
@@ -24,7 +24,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsCRT.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsCRT.h
 string
 -
 vector
@@ -42,7 +42,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGGA.h
 string
 -
 vector
@@ -62,7 +62,7 @@ std_msgs/Header.h
 gps_nmea/WGS84.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGST.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsGST.h
 string
 -
 vector
@@ -80,7 +80,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsRMC.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/GpsRMC.h
 string
 -
 vector
@@ -102,7 +102,7 @@ gps_nmea/WGS84.h
 gps_nmea/Date_gps.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h
 string
 -
 vector
@@ -118,23 +118,23 @@ ros/builtin_message_traits.h
 ros/message_operations.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/LambertCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/LambertCoord.hpp
 projection/LocalPlanarCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/projection/LocalPlanarCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/projection/LocalPlanarCoord.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/LocalPlanarCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/LocalPlanarCoord.hpp
 cmath
 -
 gps_nmea/GpsGGA.h
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsGGA.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsGGA.h
 gps_nmea/GpsCRT.h
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsCRT.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsCRT.h
 gps_nmea/GpsRMC.h
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsRMC.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsRMC.h
 gps_nmea/GpsGST.h
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsGST.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/gps_nmea/GpsGST.h
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include/projection/UTMCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include/projection/UTMCoord.hpp
 cmath
 -
 cstdio
@@ -144,25 +144,25 @@ cstdlib
 string
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/LambertCoord.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/LambertCoord.cpp
 cmath
 -
 stdexcept
 -
 projection/LambertCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/projection/LambertCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/projection/LambertCoord.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/LocalPlanarCoord.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/LocalPlanarCoord.cpp
 cmath
 -
 stdexcept
 -
 projection/LocalPlanarCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/projection/LocalPlanarCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/projection/LocalPlanarCoord.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/UTMCoord.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/UTMCoord.cpp
 projection/UTMCoord.hpp
-/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/src/projection/projection/UTMCoord.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/src/projection/projection/UTMCoord.hpp
 
 /opt/ros/noetic/include/ros/builtin_message_traits.h
 message_traits.h

@@ -1,6 +1,6 @@
-devel_space: /home/local.isima.fr/endurel/ws_tp/devel
+devel_space: /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel
 install: false
-install_space: /home/local.isima.fr/endurel/ws_tp/install
+install_space: /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install
 profile: default
-source_space: /home/local.isima.fr/endurel/ws_tp/src
-workspace: /home/local.isima.fr/endurel/ws_tp
+source_space: /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src
+workspace: /home/local.isima.fr/endurel/zz_ws_ros/ws_tp

@@ -24,7 +24,7 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/tp_2/include/tp2.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_2/include/tp2.hpp
 iterator
 -
 iostream
@@ -56,15 +56,15 @@ nav_msgs/Path.h
 sensor_msgs/MagneticField.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/tp_2/src/node_tp2.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_2/src/node_tp2.cpp
 ros/ros.h
 -
 tp2.hpp
-/home/local.isima.fr/endurel/ws_tp/src/tp_2/src/tp2.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_2/src/tp2.hpp
 
-/home/local.isima.fr/endurel/ws_tp/src/tp_2/src/tp2.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_2/src/tp2.cpp
 tp2.hpp
-/home/local.isima.fr/endurel/ws_tp/src/tp_2/src/tp2.hpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_2/src/tp2.hpp
 
 /opt/ros/noetic/include/geometry_msgs/Point.h
 string

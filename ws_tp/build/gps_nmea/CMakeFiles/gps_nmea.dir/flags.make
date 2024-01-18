@@ -6,5 +6,5 @@ CXX_FLAGS = -fPIC   -std=c++14
 
 CXX_DEFINES = -DROSCONSOLE_BACKEND_LOG4CXX -DROS_BUILD_SHARED_LIBS=1 -DROS_PACKAGE_NAME=\"gps_nmea\" -Dgps_nmea_EXPORTS
 
-CXX_INCLUDES = -I/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include -I/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include -I/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp 
+CXX_INCLUDES = -I/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/include -I/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/gps_nmea/include -I/opt/ros/noetic/include -I/opt/ros/noetic/share/xmlrpcpp/cmake/../../../include/xmlrpcpp -I/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include 
 

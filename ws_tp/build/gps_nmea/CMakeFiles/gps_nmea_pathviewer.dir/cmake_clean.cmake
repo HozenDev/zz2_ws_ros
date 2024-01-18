@@ -1,6 +1,6 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_pathviewer"
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_pathviewer.pdb"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_pathviewer"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/gps_nmea/lib/gps_nmea/gps_nmea_pathviewer.pdb"
   "CMakeFiles/gps_nmea_pathviewer.dir/src/viewer/GpsToPathViewer.cpp.o"
 )
 

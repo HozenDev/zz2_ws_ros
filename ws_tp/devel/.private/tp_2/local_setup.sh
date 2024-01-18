@@ -3,7 +3,7 @@
 
 # since this file is sourced either use the provided _CATKIN_SETUP_DIR
 # or fall back to the destination set at configure time
-: ${_CATKIN_SETUP_DIR:=/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_2}
+: ${_CATKIN_SETUP_DIR:=/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_2}
 CATKIN_SETUP_UTIL_ARGS="--extend --local"
 . "$_CATKIN_SETUP_DIR/setup.sh"
 unset CATKIN_SETUP_UTIL_ARGS

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools
+CMAKE_SOURCE_DIR = /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools
+CMAKE_BINARY_DIR = /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools
 
 # Utility rule file for run_tests.
 
@@ -67,6 +67,6 @@ CMakeFiles/run_tests.dir/clean:
 .PHONY : CMakeFiles/run_tests.dir/clean
 
 CMakeFiles/run_tests.dir/depend:
-	cd /home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools /home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools /home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools /home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools /home/local.isima.fr/endurel/ws_tp/build/ip_drawing_tools/CMakeFiles/run_tests.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/ip_drawing_tools/CMakeFiles/run_tests.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/run_tests.dir/depend
 

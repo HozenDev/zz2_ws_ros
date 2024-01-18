@@ -24,15 +24,15 @@ ros/message_operations.h
 std_msgs/Header.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/tp_sinus/src/tp_sinus_node_converter.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus/src/tp_sinus_node_converter.cpp
 ros/ros.h
-/home/local.isima.fr/endurel/ws_tp/src/tp_sinus/src/ros/ros.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus/src/ros/ros.h
 std_msgs/String.h
-/home/local.isima.fr/endurel/ws_tp/src/tp_sinus/src/std_msgs/String.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus/src/std_msgs/String.h
 nav_msgs/Odometry.h
-/home/local.isima.fr/endurel/ws_tp/src/tp_sinus/src/nav_msgs/Odometry.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus/src/nav_msgs/Odometry.h
 tp_msgs/Sinus.h
-/home/local.isima.fr/endurel/ws_tp/src/tp_sinus/src/tp_msgs/Sinus.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus/src/tp_msgs/Sinus.h
 cmath
 -
 

@@ -43,10 +43,10 @@ RM = /usr/bin/cmake -E remove -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/local.isima.fr/endurel/ws_tp/src/tp_sinus
+CMAKE_SOURCE_DIR = /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/local.isima.fr/endurel/ws_tp/build/tp_sinus
+CMAKE_BINARY_DIR = /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_sinus
 
 # Utility rule file for doxygen.
 
@@ -67,6 +67,6 @@ CMakeFiles/doxygen.dir/clean:
 .PHONY : CMakeFiles/doxygen.dir/clean
 
 CMakeFiles/doxygen.dir/depend:
-	cd /home/local.isima.fr/endurel/ws_tp/build/tp_sinus && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/local.isima.fr/endurel/ws_tp/src/tp_sinus /home/local.isima.fr/endurel/ws_tp/src/tp_sinus /home/local.isima.fr/endurel/ws_tp/build/tp_sinus /home/local.isima.fr/endurel/ws_tp/build/tp_sinus /home/local.isima.fr/endurel/ws_tp/build/tp_sinus/CMakeFiles/doxygen.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_sinus && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/tp_sinus /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_sinus /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_sinus /home/local.isima.fr/endurel/zz_ws_ros/ws_tp/build/tp_sinus/CMakeFiles/doxygen.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/doxygen.dir/depend
 

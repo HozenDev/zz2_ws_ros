@@ -1,4 +1,4 @@
-prefix=/home/local.isima.fr/endurel/ws_tp/install
+prefix=/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/install
 
 Name: pavin_drawing
 Description: Description of pavin_drawing

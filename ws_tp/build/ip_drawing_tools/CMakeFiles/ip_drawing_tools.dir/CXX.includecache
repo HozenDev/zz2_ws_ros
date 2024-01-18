@@ -6,7 +6,7 @@
 
 #IncludeRegexTransform: 
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/covpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/covpublisher.h
 ros/ros.h
 -
 eigen3/Eigen/Core
@@ -18,7 +18,7 @@ visualization_msgs/Marker.h
 string
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/pathpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/pathpublisher.h
 string
 -
 ros/ros.h
@@ -32,7 +32,7 @@ eigen3/Eigen/Dense
 visualization_msgs/Marker.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/trajpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/include/ip_drawing_tools/trajpublisher.h
 string
 -
 ros/ros.h
@@ -46,17 +46,17 @@ eigen3/Eigen/Dense
 visualization_msgs/Marker.h
 -
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/covpublisher.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/covpublisher.cpp
 ip_drawing_tools/covpublisher.h
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/covpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/covpublisher.h
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/pathpublisher.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/pathpublisher.cpp
 ip_drawing_tools/pathpublisher.h
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/pathpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/pathpublisher.h
 
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/trajpublisher.cpp
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/trajpublisher.cpp
 ip_drawing_tools/trajpublisher.h
-/home/local.isima.fr/endurel/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/trajpublisher.h
+/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/src/ip_drawing_tools/src/ip_drawing_tools/trajpublisher.h
 
 /opt/ros/noetic/include/geometry_msgs/Point.h
 string

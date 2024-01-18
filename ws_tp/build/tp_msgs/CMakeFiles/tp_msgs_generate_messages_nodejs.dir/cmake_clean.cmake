@@ -1,5 +1,5 @@
 file(REMOVE_RECURSE
-  "/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_msgs/share/gennodejs/ros/tp_msgs/msg/Sinus.js"
+  "/home/local.isima.fr/endurel/zz_ws_ros/ws_tp/devel/.private/tp_msgs/share/gennodejs/ros/tp_msgs/msg/Sinus.js"
   "CMakeFiles/tp_msgs_generate_messages_nodejs"
 )
 
