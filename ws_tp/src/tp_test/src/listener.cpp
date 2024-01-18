@@ -14,29 +14,45 @@ std::ofstream results;
 int counter;
 std::mutex results_mutex;
 
+bool odom_done;
+bool rtk_done;
+bool nat_done;
+
 void odometry_callback(const nav_msgs::Path::ConstPtr & msg)
 {
-    results_mutex.lock();
-    std::cout << "Odometry callback\n";
-    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
-    results_mutex.unlock();
+    if (!odom_done)
+    {
+	results_mutex.lock();
+	std::cout << "Odometry callback\n";
+	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+	results_mutex.unlock();
+	odom_done = true;
+    }
 }
 
 void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
 {
-    results_mutex.lock();
-    std::cout << "Rtk callback\n";
-    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
-    counter++;
-    results_mutex.unlock();
+    if (!rtk_done)
+    {
+	results_mutex.lock();
+	std::cout << "Rtk callback\n";
+	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+	results_mutex.unlock();
+	rtk_done = true;
+    }
 }
 
 void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
 {
-    results_mutex.lock();
-    std::cout << "Natural callback\n";
-    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
-    results_mutex.unlock();
+    if (!nat_done)
+    {
+	results_mutex.lock();
+	std::cout << "Natural callback\n";
+	results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
+	counter++;
+	results_mutex.unlock();
+	nat_done = true;
+    }
 }
 
 int main(int argc, char ** argv)
@@ -47,6 +63,9 @@ int main(int argc, char ** argv)
 
     results.open("results.csv");
     counter = 0;
+    odom_done = false;
+    rtk_done = false;
+    nat_done = false;
 
     ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 3, odometry_callback);
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 3, gps_rtk_callback);
@@ -57,7 +76,15 @@ int main(int argc, char ** argv)
     while(ros::ok())
     {
         ros::spinOnce();
-        loop_rate.sleep();
+
+	while (!(odom_done && rtk_done && nat_done))
+	{
+	    loop_rate.sleep();
+	}
+	
+	odom_done = false;
+	rtk_done = false;
+	nat_done = false;
     }
 
     return 0;
