@@ -82,7 +82,7 @@ int main(int argc, char ** argv)
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 3, gps_rtk_callback);
     ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 3, gps_natural_callback);
 
-    ros::Rate loop_rate(30); // 300 Hz
+    ros::Rate loop_rate(10); // 300 Hz
 
     while(ros::ok())
     {
@@ -92,14 +92,13 @@ int main(int argc, char ** argv)
 	    loop_rate.sleep();
 	}
 
-	while (odom_done || rtk_done || nat_done)
-	{
-	    done_mutex.lock();
-	    odom_done = false;
-	    rtk_done = false;
-	    nat_done = false;
-	    done_mutex.unlock();
-	}
+	done_mutex.lock();
+	odom_done = false;
+	rtk_done = false;
+	nat_done = false;
+	done_mutex.unlock();
+
+	loop_rate.sleep();
     }
 
     return 0;
