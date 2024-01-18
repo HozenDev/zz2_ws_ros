@@ -12,49 +12,31 @@
 
 std::ofstream results;
 int counter;
-
-double odom_x;
-double odom_y;
-double rtk_x;
-double rtk_y;
-double nat_x;
-double nat_y;
-
-bool odom_done;
-bool rtk_done;
-bool nat_done;
+std::mutex results_mutex;
 
 void odometry_callback(const nav_msgs::Path::ConstPtr & msg)
 {
-    odom_done = false;
-    
+    results_mutex.lock();
     std::cout << "Odometry callback\n";
-    odom_x = msg->poses[counter].pose.position.x;
-    odom_y = msg->poses[counter].pose.position.y;
-
-    odom_done = true;
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+    results_mutex.unlock();
 }
 
 void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
 {
-    rtk_done = false;
-    
+    results_mutex.lock();
     std::cout << "Rtk callback\n";
-    rtk_x = msg->poses[counter].pose.position.x;
-    rtk_y = msg->poses[counter].pose.position.y;
-
-    rtk_done = true;
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
+    counter++;
+    results_mutex.unlock();
 }
 
 void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
 {
-    nat_done = false;
-    
+    results_mutex.lock();
     std::cout << "Natural callback\n";
-    nat_x = msg->poses[counter].pose.position.x;
-    nat_y = msg->poses[counter].pose.position.y;
-
-    nat_done = true;
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+    results_mutex.unlock();
 }
 
 int main(int argc, char ** argv)
@@ -66,24 +48,15 @@ int main(int argc, char ** argv)
     results.open("results.csv");
     counter = 0;
 
-    odom_done = false;
-    rtk_done = false;
-    nat_done = false;
-
     ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 1000, odometry_callback);
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 1000, gps_rtk_callback);
     ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 1000, gps_natural_callback);
 
-    ros::Rate loop_rate(10); // 300 Hz
+    ros::Rate loop_rate(300); // 300 Hz
 
     while(ros::ok())
     {
         ros::spinOnce();
-
-	while (!(odom_done && rtk_done && nat_done)) {
-	    results << odom_x << "," << odom_y << "," << rtk_x << "," << rtk_y << "," << nat_x << "," << nat_y << "\n";
-	}
-	
         loop_rate.sleep();
     }
 
