@@ -52,7 +52,7 @@ int main(int argc, char ** argv)
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 3, gps_rtk_callback);
     ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 3, gps_natural_callback);
 
-    ros::Rate loop_rate(0.5); // 300 Hz
+    ros::Rate loop_rate(0.1); // 300 Hz
 
     while(ros::ok())
     {
