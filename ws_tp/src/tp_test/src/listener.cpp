@@ -26,7 +26,7 @@ void gps_rtk_callback(const nav_msgs::Path::ConstPtr& msg)
 {
     results_mutex.lock();
     std::cout << "Rtk callback\n";
-    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
     counter++;
     results_mutex.unlock();
 }
@@ -35,7 +35,7 @@ void gps_natural_callback(const nav_msgs::Path::ConstPtr& msg)
 {
     results_mutex.lock();
     std::cout << "Natural callback\n";
-    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << ",";
+    results << msg->poses[counter].pose.position.x << "," << msg->poses[counter].pose.position.y << "\n";
     results_mutex.unlock();
 }
 
@@ -52,7 +52,7 @@ int main(int argc, char ** argv)
     ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 1000, gps_rtk_callback);
     ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 1000, gps_natural_callback);
 
-    ros::Rate loop_rate(300); // 300 Hz
+    ros::Rate loop_rate(1); // 300 Hz
 
     while(ros::ok())
     {
