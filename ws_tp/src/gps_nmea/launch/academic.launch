@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="topic_out_name" default="/gps/fix" />
+  <arg name="topic_in_name" default="/gps_gga" />
+  <arg name="topic_out_frame_id" default="dgps"/>
+
+  <node pkg="gps_nmea" type="gps_nmea_academic" name="gps_nmea_academic" output="screen"> 
+   <param name="/publisher/academic_gps" value="$(arg topic_out_name)" />
+   <param name="/publisher/frame_id" value="$(arg topic_out_frame_id)" />
+   <param name="/subscriber/consumer_gps" value="$(arg topic_in_name)" />
+  </node>
+</launch>

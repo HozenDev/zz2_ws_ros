@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="topic_out_name" default="/gps_gga" />
+  <arg name="topic_in_name" default="/fix" />
+  <arg name="topic_out_frame_id" default="dgps"/>
+  <arg name="apply_offset" default="false"/>
+  <arg name="offset_east" default="0.0"/>
+  <arg name="offset_north" default="0.0"/>
+
+  <node pkg="gps_nmea" type="gps_nmea_antiacademic" name="gps_nmea_antiacademic" output="screen"> 
+   <param name="/publisher/academic_gps" value="$(arg topic_out_name)" />
+   <param name="/publisher/frame_id" value="$(arg topic_out_frame_id)" />
+   <param name="/subscriber/consumer_gps" value="$(arg topic_in_name)" />
+   <param name="/apply_offset" value="$(arg apply_offset)" />
+   <param name="/offset_east" value="$(arg offset_east)" />
+   <param name="/offset_north" value="$(arg offset_north)" />
+  </node>
+</launch>

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+  <node pkg="gps_nmea" type="gps_nmea_driver" name="gps_nmea_driver" output="screen"> 
+    <rosparam file="$(find gps_nmea)/config/serial_gps.yaml" command="load"/>
+  </node>
+</launch>

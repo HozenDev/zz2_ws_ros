@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="config_serial" default="$(find gps_nmea)/config/serial_gps.yaml" doc="[string] serial configuration file path"/>
+
+  <node pkg="gps_nmea" type="gps_nmea_driver" name="gps_nmea_driver" output="screen"> 
+    <rosparam file="$(arg config_serial)" command="load"/>
+  </node>
+</launch>

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+  <include file="$(find gps_nmea)/launch/driver.launch"></include>
+  <include file="$(find gps_nmea)/launch/parser.launch"></include>
+  <include file="$(find gps_nmea)/launch/projection.launch"></include>
+</launch>

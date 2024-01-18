@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="parser_type" default="enabled"/> 
+  <!-- Choice are enabled, disabled, ignore (see include/tools/NmeaFrame.hpp)-->
+  <arg name="soft_error_catching" default="false"/> 
+  <arg name="special_zmax_parsing" default="false"/>
+
+  <node pkg="gps_nmea" type="gps_nmea_parser" name="gps_nmea_parser" output="screen"> 
+    <param name="parser_type" type="string" value="$(arg parser_type)" />
+    <param name="soft_error_catching" type="bool" value="$(arg soft_error_catching)" />
+    <param name="special_zmax_parsing" type="bool" value="$(arg special_zmax_parsing)"/>
+  </node>
+</launch>

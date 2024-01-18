@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="planar_type" default="lambertIIe"/>
+  <arg name="projection_config" default="$(find gps_nmea)/config/projection.yaml"/>
+
+  <node pkg="gps_nmea" type="gps_nmea_trajviewer" name="gps_nmea_trajviewer" output="screen">
+    <rosparam command="load" file="$(arg projection_config)" />
+    <rosparam command="load" file="$(find gps_nmea)/config/transform_param.yaml" /> 
+    <param name="planar_type" type="string" value="$(arg planar_type)" />
+  </node>
+</launch>

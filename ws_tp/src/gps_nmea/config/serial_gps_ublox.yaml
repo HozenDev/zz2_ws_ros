@@ -1,0 +1,3 @@
+serial_dev: '/dev/ttyACM0'
+baudrate: 115200
+frame_id : 'gpsublox'

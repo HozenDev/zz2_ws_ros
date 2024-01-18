@@ -1,0 +1,7 @@
+<?xml version="1.0"?>
+<launch>
+
+  <node pkg="gps_nmea" type="gps_nmea_filter" name="gps_nmea_filter" output="screen"> 
+    <rosparam command="load" file="$(find gps_nmea)/config/filter_param.yaml"/>
+  </node>
+</launch>

@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="planar_type" default="geolocal"/>
+  <arg name="transform_parameters_file_lambertIIe" default="$(find gps_nmea)/config/transform_lambertIIe.yaml"/>
+  <arg name="transform_parameters_file_geolocal" default="$(find gps_nmea)/config/transform_geolocal.yaml"/>
+  <arg name="transform_parameters_file_utm" default="$(find gps_nmea)/config/transform_utm.yaml"/>
+  
+  <node pkg="gps_nmea" type="gps_nmea_pathviewer" name="gps_nmea_pathviewer" output="screen" if="$(eval planar_type == 'geolocal')">
+    <rosparam file="$(arg transform_parameters_file_geolocal)" command="load" />
+  </node>
+  
+  <node pkg="gps_nmea" type="gps_nmea_pathviewer" name="gps_nmea_pathviewer" output="screen" if="$(eval planar_type == 'utm')">
+    <rosparam file="$(arg transform_parameters_file_utm)" command="load" />
+  </node>
+  
+  <node pkg="gps_nmea" type="gps_nmea_pathviewer" name="gps_nmea_pathviewer" output="screen" if="$(eval planar_type == 'lambertIIe')">
+    <rosparam file="$(arg transform_parameters_file_lambertIIe)" command="load" />
+  </node>
+  
+</launch>
+
+  

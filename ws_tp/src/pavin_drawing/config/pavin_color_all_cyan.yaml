@@ -1,0 +1,8 @@
+# the color must be a vector 4 of double (between 0 and 1)
+# column : [red, green, blue, alpha]
+road_color: [0., 1., 1., 1.]
+roadMarks_color: [0., 1., 1., 1.]
+wall_color: [0., 1., 1., 1.]
+fence_color: [0., 1., 1., 1.]
+circle_light_signs_color: [0., 1., 1., 1.]
+circle_landmark_color: [0.,1.,1.,1]

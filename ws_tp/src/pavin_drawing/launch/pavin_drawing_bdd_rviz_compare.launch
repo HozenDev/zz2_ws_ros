@@ -1,0 +1,57 @@
+<?xml version="1.0"?>
+<launch>
+    
+  <arg name="rviz" default="true" doc="[bool] launch RViz"/>
+
+  <arg name="x" default="0.0"/>
+  <arg name="y" default="0.0"/>
+  <arg name="z" default="0.0"/>
+  <arg name="yaw1" default="-0.01"/>
+  <arg name="yaw2" default="0.0"/>
+  <arg name="yaw3" default="0.0"/>
+  <arg name="yaw4" default="-0.01"/>
+  <node pkg="tf2_ros" type="static_transform_publisher" name="map1_to_map" args="$(arg x) $(arg y) $(arg z) $(arg yaw1) 0 0 map map1" />
+  <node pkg="tf2_ros" type="static_transform_publisher" name="map2_to_map" args="$(arg x) $(arg y) $(arg z) $(arg yaw2) 0 0 map map2" />
+  <node pkg="tf2_ros" type="static_transform_publisher" name="map3_to_map" args="$(arg x) $(arg y) $(arg z) $(arg yaw3) 0 0 map map3" />
+  <node pkg="tf2_ros" type="static_transform_publisher" name="map4_to_map" args="$(arg x) $(arg y) $(arg z) $(arg yaw4) 0 0 map map4" />
+  
+  <node pkg="pavin_drawing" type="pavin_drawing_bdd" name="pavin_drawing_bdd" output="screen">
+    <rosparam file="$(find pavin_drawing)/config/pavin_color_all_red.yaml" command="load"/>
+    <rosparam file="$(find pavin_drawing)/config/projection_l2e_dwg.yaml" command="load"/>
+    <param name="data_base_name" value="pavin_lambertIIe_Direct_DWG_2020" />
+    <param name="visualization_marker_topic_name" value="visualization_marker_1" />
+    <param name="pavin_drawing_frameid" value="map1" />
+    <param name="print_elements" value= "false"/>
+  </node>
+  <node pkg="pavin_drawing" type="pavin_drawing_bdd" name="pavin_drawing_bdd_2" output="screen">
+    <rosparam file="$(find pavin_drawing)/config/pavin_color_all_green.yaml" command="load"/>
+    <rosparam file="$(find pavin_drawing)/config/projection_geolocal.yaml" command="load"/>
+    <param name="data_base_name" value="pavin_geolocal_CLFD_DWG_2020" />
+    <param name="visualization_marker_topic_name" value="visualization_marker_2" />
+    <param name="pavin_drawing_frameid" value="map2" />
+    <param name="print_elements" value= "false"/>
+  </node>
+
+  <node pkg="pavin_drawing" type="pavin_drawing_bdd" name="pavin_drawing_bdd_3" output="screen">
+    <rosparam file="$(find pavin_drawing)/config/pavin_color_all_cyan.yaml" command="load"/>
+    <rosparam file="$(find pavin_drawing)/config/projection_utm_dwg.yaml" command="load"/>
+    <param name="data_base_name" value="pavin_utm_DWG_2020" />
+    <param name="visualization_marker_topic_name" value="visualization_marker_3" />
+    <param name="pavin_drawing_frameid" value="map3" />
+    <param name="print_elements" value= "false"/>
+  </node>
+
+  <node pkg="pavin_drawing" type="pavin_drawing_bdd" name="pavin_drawing_bdd_4" output="screen">
+    <rosparam file="$(find pavin_drawing)/config/pavin_color_all_magenta.yaml" command="load"/>
+    <rosparam file="$(find pavin_drawing)/config/projection_l2e_dwg.yaml" command="load"/>
+    <param name="data_base_name" value="pavin_lambertIIe_DWG_2020" />
+    <param name="visualization_marker_topic_name" value="visualization_marker_4" />
+    <param name="pavin_drawing_frameid" value="map4" />
+    <param name="print_elements" value= "false"/>
+  </node>
+  
+  <node name="rviz" pkg="rviz" type="rviz" if="$(arg rviz)"
+        args="-d $(find pavin_drawing)/rviz/pavin_compare.rviz"/>
+
+
+</launch>

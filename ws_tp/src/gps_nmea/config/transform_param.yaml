@@ -1,0 +1,14 @@
+frame_id:
+  world: map
+  robot: robot_gt
+
+subscriber:
+  gps: /gps_planar
+
+publisher:
+  traj: /gps_traj
+
+values:
+  altitude: false
+  additional_offset_x: -67.9736
+  additional_offset_y: -82.1364

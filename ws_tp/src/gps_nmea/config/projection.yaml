@@ -1,0 +1,40 @@
+# Planar type choice : geolocal, utm or lambertIIe
+planar_type: geolocal
+geolocal_datum:
+# reference enregistrée ici : http://rgp.ign.fr/STATIONS/#CLFD
+    ref_lat_deg: 45
+    ref_lat_min: 45
+    ref_lat_sec: 39.45581
+    ref_lon_deg: 3
+    ref_lon_min: 6
+    ref_lon_sec: 39.85802
+    ref_alt: 473.600
+# Geoid height = 51.150 (meters); 
+# Orthometric height (height above EGM96 geoid which approximates mean sea level) 473.600 becomes 422.45 (meters) 
+# Useful web at https://www.unavco.org/software/geodetic-utilities/geoid-height-calculator/geoid-height-calculator.html
+    geoid_height: 51.150
+lambert_datum:
+# conversion lambert 2 etendu de l'antenne http://rgp.ign.fr/STATIONS/#CLFD
+    ref_x: 660256.964
+    ref_y: 84812.795
+    ref_altitude: 416.0
+utm_datum:
+# coordonnees centre pavin
+    ref_x: 508570.08245838
+    ref_y: 5067413.11274877
+# local coordinates adjustements for PAVIN site
+# theses following values are not always used for projection process but useful for next processes (multiple drawings for example)
+# note that odometry produced by projection node use apply offset
+apply_offset: false
+offset_east: -67.55538937
+offset_north: -81.88550075
+offset_up: 0.
+# local coordinates adjustements that aims to adapt from many kinds of gps receivers
+apply_secundary_offset: false
+secundary_offset_east: 0.
+secundary_offset_north: 0.
+secundary_offset_up: 0.
+# frame id collection
+frame_id_odom: map
+frame_id_planar: dgps
+frame_id_ps: dgps

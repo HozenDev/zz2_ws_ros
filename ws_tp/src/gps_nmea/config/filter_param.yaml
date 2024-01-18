@@ -1,0 +1,17 @@
+select:
+  gga: false
+  planar: true
+  odom: false
+
+subscribe:
+  gga: /gps_gga
+  planar: /gps_planar
+  odom: /gps_odom
+
+publish:
+  gga: /gps_gga_filtered
+  planar: /gps_planar_filtered
+  odom: /gps_odom_filtered
+
+# time windowing for low pass filter (between 0 and 1)
+windowing_filter: 0.5

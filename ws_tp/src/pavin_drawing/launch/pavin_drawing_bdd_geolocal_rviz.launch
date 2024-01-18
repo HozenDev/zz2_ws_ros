@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="set_projection_parameters_file" default="$(find pavin_drawing)/config/projection_geolocal.yaml"/>
+  <arg name="set_color_parameters_file" default="$(find pavin_drawing)/config/pavin_color.yaml"/>
+  <arg name="set_data_base_name" default="pavin_geolocal_CLFD_DWG_2020"/>
+
+  <include file="$(find pavin_drawing)/launch/pavin_drawing_bdd_rviz.launch">
+    <param name="projection_parameters_file" value="$(set_projection_parameters_file)" />
+    <param name="color_parameters_file" value="$(set_color_parameters_file)" />
+    <param name="data_base_name" value="$(set_data_base_name)" />
+  </include>
+
+
+</launch>

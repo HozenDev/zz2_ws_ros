@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<launch>
+
+  <arg name="projection_parameters_file" default="$(find pavin_drawing)/config/projection_l2e_direct_dwg.yaml"/>
+  <arg name="color_parameters_file" default="$(find pavin_drawing)/config/pavin_color.yaml"/>
+  <arg name="data_base_name" default="pavin_geolocal_CLFD_DWG_2020"/>
+  <arg name="rviz" default="true" doc="[bool] launch RViz"/>
+
+  <node pkg="pavin_drawing" type="pavin_drawing_bdd" name="pavin_drawing_bdd" output="screen">
+    <rosparam file="$(arg projection_parameters_file)" command="load"/>
+    <rosparam file="$(arg color_parameters_file)" command="load"/>
+    <param name="data_base_name" value="$(arg data_base_name)" />
+    <param name="visualization_marker_topic_name" value="visualization_marker" />
+    <param name="pavin_drawing_frameid" value="map" />
+    <param name="print_elements" value= "false"/>
+  </node>
+
+  <node name="rviz" pkg="rviz" type="rviz" if="$(arg rviz)"
+        args="-d $(find pavin_drawing)/rviz/pavin.rviz"/>
+
+
+</launch>

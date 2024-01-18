@@ -1,0 +1,15 @@
+# Planar type choice : geolocal, utm or lambertIIe
+# we suggest also notransform for repeating coordinates (ip_sig_bdd)
+planar_type: lambertIIe
+lambert_datum:
+# coordonnees centre pavin
+    ref_x: 660190.2153
+    ref_y: 2084730.2502
+# local coordinates adjustements that aims to adapt from many kinds of gps receivers
+apply_secundary_offset: false
+secundary_offset_east: 0.444504
+secundary_offset_north: 1.034477
+secundary_offset_up: 0.
+# frame id collection
+frame_id_odom: map
+frame_id_planar: dgps

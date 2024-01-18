@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<launch>
+  <!-- Parameters -->
+  <arg name="path" default="$(find gps_nmea)/bag" doc="[string] path of the bag file "/>
+  <arg name="file" default="2019-09-17-10-17-14" doc="[string] name of the bag file"/>
+  <arg name="this_package" value="$(find gps_nmea)"/>
+  <arg name="rviz" default="true" doc="[bool] launch RViz"/>
+  <arg name="voir_dgps" value="true"/>
+  <!-- possibilities are 'lambertIIe' 'utm' 'geolocal'-->
+  <arg name="planar_type" default="geolocal"/>
+  <!-- possibility are 'pavin' 'pavin_lambert_simple' 'pavin_geolocal_CLFD'-->
+  <arg name="data_base_name" default="pavin_geolocal_CLFD"/>
+
+  
+  <include file="$(find pavin_drawing)/launch/pavin_drawing_bdd.launch">
+    <arg name="planar_type" value="$(arg planar_type)"/>
+    <arg name="data_base_name" value="$(arg data_base_name)"/>
+  </include>
+  
+  <!-- GPS stuff -->
+  <include file="$(find gps_nmea)/launch/parser.launch"></include>
+
+  <include file="$(find gps_nmea)/launch/projection.launch">
+    <arg name="planar_type" value="$(arg planar_type)"/>
+  </include>
+
+  <include file="$(find gps_nmea)/launch/pathviewer.launch">
+    <arg name="planar_type" value="$(arg planar_type)"/>
+  </include>
+
+  <!-- Bag launch -->
+  <node pkg="rosbag" type="play" name="player" args="--clock -r 1 --topics 
+           /gps_sentence
+           --bags $(arg path)/$(arg file).bag">
+  </node>
+
+  <!-- Viewer launch -->
+  <node name="rviz" pkg="rviz" type="rviz" if="$(arg rviz)"
+        args="-d $(arg this_package)/rviz/simple_gps_path_viewer.rviz"/>
+
+
+
+</launch>
