@@ -75,8 +75,8 @@ int main(int argc, char ** argv)
 
     while(ros::ok())
     {
-        ros::spinOnce();
-
+	ros::spin();
+	
 	while (!(odom_done && rtk_done && nat_done))
 	{
 	    loop_rate.sleep();
