@@ -48,11 +48,11 @@ int main(int argc, char ** argv)
     results.open("results.csv");
     counter = 0;
 
-    ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 1000, odometry_callback);
-    ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 1000, gps_rtk_callback);
-    ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 1000, gps_natural_callback);
+    ros::Subscriber odom_sub = n.subscribe("/path_odom_robot", 3, odometry_callback);
+    ros::Subscriber gps_rtk_sub = n.subscribe("/path_gps", 3, gps_rtk_callback);
+    ros::Subscriber gps_natural_sub = n.subscribe("/path_gps_natural", 3, gps_natural_callback);
 
-    ros::Rate loop_rate(1); // 300 Hz
+    ros::Rate loop_rate(1000); // 300 Hz
 
     while(ros::ok())
     {
