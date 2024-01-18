@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/ip_drawing_tools/lib/pkgconfig/ip_drawing_tools.pc

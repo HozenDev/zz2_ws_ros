@@ -1,0 +1,8 @@
+prefix=/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea
+
+Name: gps_nmea
+Description: Description of gps_nmea
+Version: 0.0.0
+Cflags: -I/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include -I/home/local.isima.fr/endurel/ws_tp/src/gps_nmea/include
+Libs: -L${prefix}/lib -lgps_nmea
+Requires: message_runtime message_filters nav_msgs roscpp sensor_msgs std_msgs tf ip_drawing_tools

@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_msgs/lib/python3/dist-packages/tp_msgs/msg/_Sinus.py

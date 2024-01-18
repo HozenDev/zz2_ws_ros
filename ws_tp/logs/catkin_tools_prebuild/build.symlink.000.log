@@ -1,0 +1,46 @@
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./setup.sh
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./local_setup.sh
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./setup.zsh
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./env.sh
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./_setup_util.py
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./cmake.lock
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./local_setup.bash
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./setup.bash
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/./local_setup.zsh
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/lib/pkgconfig/catkin_tools_prebuild.pc
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig.cmake
+Symlinking /home/local.isima.fr/endurel/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig-version.cmake
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/local_setup.bash, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.bash)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/cmake.lock, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./cmake.lock)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/local_setup.sh, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.sh)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/env.sh, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./env.sh)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/setup.zsh, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.zsh)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/setup.bash, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.bash)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/_setup_util.py, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./_setup_util.py)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/local_setup.zsh, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.zsh)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/setup.sh, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.sh)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig.cmake, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig.cmake)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig-version.cmake, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig-version.cmake)
+Cleaning: (/home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/.private/catkin_tools_prebuild/lib/pkgconfig/catkin_tools_prebuild.pc, /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/lib/pkgconfig/catkin_tools_prebuild.pc)
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.bash
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.sh
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./env.sh
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.zsh
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.bash
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./_setup_util.py
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./local_setup.zsh
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/./setup.sh
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig.cmake
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/share/catkin_tools_prebuild/cmake/catkin_tools_prebuildConfig-version.cmake
+Already unlinked: {}
+Unlinking: /home/sherpa/Documents/enseignement/ISIMA/ROS/TP/TP_1/etudiant/ws_tp/devel/lib/pkgconfig/catkin_tools_prebuild.pc
+Already unlinked: {}

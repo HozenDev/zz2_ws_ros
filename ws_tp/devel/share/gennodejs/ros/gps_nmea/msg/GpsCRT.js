@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/share/gennodejs/ros/gps_nmea/msg/GpsCRT.js

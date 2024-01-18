@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_2/lib/pkgconfig/tp_2.pc

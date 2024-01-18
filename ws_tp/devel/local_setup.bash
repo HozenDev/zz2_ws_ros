@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/catkin_tools_prebuild/local_setup.bash

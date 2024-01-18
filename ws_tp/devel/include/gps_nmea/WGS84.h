@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/include/gps_nmea/WGS84.h

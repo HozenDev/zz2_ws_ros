@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/gps_nmea/share/gps_nmea/cmake/gps_nmea-msg-paths.cmake

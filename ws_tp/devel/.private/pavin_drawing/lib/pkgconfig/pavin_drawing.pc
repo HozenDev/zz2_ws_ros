@@ -1,0 +1,8 @@
+prefix=/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing
+
+Name: pavin_drawing
+Description: Description of pavin_drawing
+Version: 0.0.0
+Cflags: -I/home/local.isima.fr/endurel/ws_tp/src/pavin_drawing/include
+Libs: -L${prefix}/lib -lpavin_drawing
+Requires: gps_nmea

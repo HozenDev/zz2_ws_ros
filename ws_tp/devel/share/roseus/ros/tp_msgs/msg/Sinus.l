@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_msgs/share/roseus/ros/tp_msgs/msg/Sinus.l

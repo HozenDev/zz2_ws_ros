@@ -1,0 +1,8 @@
+prefix=/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_sinus
+
+Name: tp_sinus
+Description: Description of tp_sinus
+Version: 0.0.0
+Cflags: 
+Libs: -L${prefix}/lib 
+Requires: 

@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>pavin_drawing</name>
+  <version>0.0.0</version>
+  <description>The pavin_drawing package</description>
+
+  <maintainer email="laurent.malaterre@uca.fr">Laurent Malaterre</maintainer>
+
+  <license>BSD</license>
+
+  <author email="laurent.malaterre@uca.fr">Laurent Malaterre</author>
+
+  <buildtool_depend>catkin</buildtool_depend>
+  
+  <depend>roscpp</depend>
+  <depend>gps_nmea</depend>
+  <depend>ip_postgis_bdd_lib</depend>
+
+</package>
+

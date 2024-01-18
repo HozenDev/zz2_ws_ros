@@ -1,0 +1,8 @@
+prefix=/home/local.isima.fr/endurel/ws_tp/install
+
+Name: ip_drawing_tools
+Description: Description of ip_drawing_tools
+Version: 0.0.0
+Cflags: -I${prefix}/include
+Libs: -L${prefix}/lib -lip_drawing_tools
+Requires: 

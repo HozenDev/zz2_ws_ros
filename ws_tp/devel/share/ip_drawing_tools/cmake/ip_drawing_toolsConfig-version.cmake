@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/ip_drawing_tools/share/ip_drawing_tools/cmake/ip_drawing_toolsConfig-version.cmake

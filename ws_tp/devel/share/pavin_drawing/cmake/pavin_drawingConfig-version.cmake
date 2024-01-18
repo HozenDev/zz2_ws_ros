@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/pavin_drawing/share/pavin_drawing/cmake/pavin_drawingConfig-version.cmake

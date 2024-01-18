@@ -1,0 +1,1 @@
+/home/local.isima.fr/endurel/ws_tp/devel/.private/tp_sinus/lib/pkgconfig/tp_sinus.pc

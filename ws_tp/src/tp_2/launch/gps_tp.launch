@@ -1,0 +1,13 @@
+<launch>
+
+<!--
+    Faire un namespace
+<groupe ns="rtk">
+
+</groupe>
+
+    Définir un namespace
+<node ... ns="..."
+-->
+
+</launch>

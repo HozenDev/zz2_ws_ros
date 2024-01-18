@@ -1,0 +1,6 @@
+devel_space: /home/local.isima.fr/endurel/ws_tp/devel
+install: false
+install_space: /home/local.isima.fr/endurel/ws_tp/install
+profile: default
+source_space: /home/local.isima.fr/endurel/ws_tp/src
+workspace: /home/local.isima.fr/endurel/ws_tp
